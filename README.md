@@ -7,7 +7,7 @@
 
 <img src="public/logo.svg" alt="Photobox logo" width="96" height="96">
 
-Photo Booth clone powered by the [Noisemaker](https://noisemaker.app/) shader pipeline. Real-time WebGL effects on your webcam feed.
+Photo Booth clone powered by the [Noisemaker](https://noisemaker.graphics/) shader pipeline. Real-time WebGL effects on your webcam feed.
 
 ## Features
 
@@ -39,7 +39,7 @@ npm test
 ## Tech Stack
 
 - Vanilla JavaScript (ES modules, no framework)
-- [Noisemaker](https://noisemaker.app/) shader pipeline via CDN
+- [Noisemaker](https://noisemaker.graphics/) shader pipeline via CDN
 - [Playwright](https://playwright.dev/) for end-to-end testing
 - Served with `http-server` — no build tools needed
 
